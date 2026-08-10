@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #0a1e30;
+  color: #eaf2fa;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #ff6b4a;
+  color: #0a1e30;
+}
+
+/* Blueprint grid backdrop, layered fine + major rulings */
+.blueprint-field {
+  background-color: #0a1e30;
+  background-image:
+    linear-gradient(rgba(30, 66, 102, 0.5) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 66, 102, 0.5) 1px, transparent 1px),
+    linear-gradient(rgba(30, 66, 102, 0.9) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 66, 102, 0.9) 1px, transparent 1px);
+  background-size:
+    24px 24px,
+    24px 24px,
+    120px 120px,
+    120px 120px;
+}
+
+/* corner crosshair / registration mark, used on section edges */
+.reg-mark {
+  position: relative;
+}
+.reg-mark::before,
+.reg-mark::after {
+  content: "";
+  position: absolute;
+  background: #4a6b8a;
+}
+.reg-mark::before {
+  width: 13px;
+  height: 1px;
+}
+.reg-mark::after {
+  width: 1px;
+  height: 13px;
+}
+
+.stencil {
+  letter-spacing: 0.04em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
