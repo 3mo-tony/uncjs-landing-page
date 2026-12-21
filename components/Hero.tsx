@@ -7,13 +7,15 @@ export default function Hero() {
     <section id="top" className="relative overflow-hidden blueprint-field">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-14 pt-10 sm:gap-12 sm:px-6 sm:pb-20 sm:pt-16 lg:grid-cols-[1.05fr_1fr] lg:gap-8 lg:pb-28 lg:pt-24">
         <div>
-          <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-accent sm:mb-5 sm:text-xs">
-            unc.js — CLI for Node backends
-          </p>
-          <h1 className="stencil font-mono text-[2rem] font-bold leading-[1.08] text-ink min-[400px]:text-[2.25rem] sm:text-5xl lg:text-6xl">
-            Forge production-ready
-            <br />
-            backends <span className="text-accent">in seconds.</span>
+          <h1 className="font-mono">
+            <span className="mb-4 block text-[10px] uppercase tracking-[0.2em] text-accent sm:mb-5 sm:text-xs">
+              unc.js — CLI for Node backends
+            </span>{" "}
+            <span className="stencil block text-[2rem] font-bold leading-[1.08] text-ink min-[400px]:text-[2.25rem] sm:text-5xl lg:text-6xl">
+              Forge production-ready
+              <br />
+              backends <span className="text-accent">in seconds.</span>
+            </span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-ink-dim sm:text-lg">
             unc.js scaffolds Express apps in JS or TS, wires up Mongoose,

@@ -19,7 +19,7 @@ export default function OpenGraphImage() {
           padding: "64px",
           backgroundColor: "#0A1E30",
           backgroundImage:
-            "linear-gradient(rgba(30, 66, 102, 0.55) 1px, transparent 1px), linear-gradient(90deg, rgba(30, 66, 102, 0.55) 1px, transparent 1px)",
+            "linear-gradient(#1E42668C 1px, transparent 1px), linear-gradient(90deg, #1E42668C 1px, transparent 1px)",
           backgroundSize: "48px 48px",
           color: "#EAF2FA",
           fontFamily: "ui-monospace, monospace",
@@ -46,9 +46,16 @@ export default function OpenGraphImage() {
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
-          <div style={{ fontSize: "56px", fontWeight: 800, lineHeight: 1.1 }}>
-            Forge production-ready
-            <br />
+          <div
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              fontSize: "56px",
+              fontWeight: 800,
+              lineHeight: 1.1,
+            }}
+          >
+            <span>Forge production-ready</span>
             <span style={{ color: "#FF6B4A" }}>backends in seconds.</span>
           </div>
           <div

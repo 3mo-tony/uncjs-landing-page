@@ -19,7 +19,7 @@ The fastest path is [Vercel](https://vercel.com/new) — connect the repo (or ru
 
 This site is what will actually get indexed by Google — `npmjs.com` package pages rank slowly on their own, especially for scoped, low-traffic packages. Once this is deployed:
 
-1. **Point a real domain at it** (or use the Vercel-provided one) and update `SITE_URL` in `app/layout.tsx` to match — it currently defaults to `https://uncjs.dev`.
+1. **Point a real domain at it** (or use the Vercel-provided one). On Vercel the canonical URL follows the production domain automatically; elsewhere set `NEXT_PUBLIC_SITE_URL`.
 2. **Submit the URL in [Google Search Console](https://search.google.com/search-console)** and request indexing — this is the single biggest lever for getting picked up quickly instead of waiting for an organic crawl.
 3. **Link to it** from the GitHub repo (repo description/website field), your npm README, and anywhere else you post — inbound links are what tell Google the page matters.
 4. The `metadata` object in `app/layout.tsx` already sets title, description, keywords, Open Graph, and Twitter card tags, and there's an `alternates.canonical` pointing at the site — all of this feeds directly into how Google indexes and displays the page.
@@ -41,6 +41,7 @@ components/
   HowItWorks.tsx            init → generate → dev sequence
   OrmSupport.tsx             Mongoose / Prisma / Sequelize cards
   FileTree.tsx                generated project structure
+  Faq.tsx
   Footer.tsx
 ```
 

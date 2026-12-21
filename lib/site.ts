@@ -1,13 +1,13 @@
 const DEFAULT_DESCRIPTION =
   "unc.js is a CLI that scaffolds Express backends (JS or TS) wired to Mongoose, Prisma, or Sequelize, and generates full CRUD modules in one command. Like Nest's nest, but light.";
 
-const DEFAULT_TITLE = "Forge production-ready Node backends in seconds";
+const DEFAULT_TITLE = "Express backend & CRUD generator CLI for Node.js";
 
-/** Production site URL. Set NEXT_PUBLIC_SITE_URL to your *.vercel.app URL (or custom domain). */
+/** Production site URL. NEXT_PUBLIC_SITE_URL overrides; otherwise Vercel's stable production domain (VERCEL_URL is per-deployment and login-protected). */
 export function getSiteUrl(): string {
   const configured =
     process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
-    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : undefined);
+    process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
   if (configured) {
     const withProtocol = configured.startsWith("http")
