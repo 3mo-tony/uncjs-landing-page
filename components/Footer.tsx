@@ -21,7 +21,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col gap-4 border-t border-grid pt-6 font-mono text-[11px] text-ink-faint sm:mt-16 sm:flex-row sm:items-center sm:justify-between sm:text-xs">
-          <span>unc.js · MIT-licensed CLI, ISC-licensed package</span>
+          <span>unc.js · MIT License</span>
           <div className="flex flex-wrap gap-5">
             <a
               href="https://www.npmjs.com/package/@3mo.tony/unc.js"

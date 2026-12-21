@@ -1,34 +1,57 @@
-# unc.js — landing page
+# unc.js landing page
 
-Next.js (App Router) + TypeScript + Tailwind landing page for [`@3mo.tony/unc.js`](https://www.npmjs.com/package/@3mo.tony/unc.js).
+Source for [uncjs.vercel.app](https://uncjs.vercel.app), the website of **unc.js**: a CLI that scaffolds Express backends (JavaScript or TypeScript) with Mongoose, Prisma, or Sequelize, and generates full CRUD modules in one command.
 
-## Run locally
+> Looking for the CLI itself? See [`@3mo.tony/unc.js` on npm](https://www.npmjs.com/package/@3mo.tony/unc.js), the [source code](https://github.com/3mo-tony/uncjs), or the [command reference](https://github.com/3mo-tony/uncjs/blob/main/COMMANDS.md).
+
+## Try unc.js
 
 ```bash
+npx @3mo.tony/unc.js init my-api
+```
+
+## Tech stack
+
+- [Next.js 14](https://nextjs.org) (App Router)
+- TypeScript
+- Tailwind CSS
+
+## Run the site locally
+
+```bash
+git clone https://github.com/3mo-tony/uncjs-landing-page.git
+cd uncjs-landing-page
 npm install
 npm run dev
 ```
-## Structure
+
+Then open http://localhost:3000.
+
+| Script | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm start` | Serve the production build |
+
+## Configuration
+
+| Variable | Required | Description |
+|---|---|---|
+| `NEXT_PUBLIC_SITE_URL` | No | Public URL used for the canonical link, sitemap, and social tags. On Vercel it defaults to the project's production domain. |
+
+Search engine indexing is enabled only for Vercel production deployments (`VERCEL_ENV=production`). Everywhere else, the site is served as `noindex`.
+
+## Project structure
 
 ```
-app/
-  layout.tsx      fonts (next/font/google), metadata/SEO
-  page.tsx        assembles all sections
-  globals.css     blueprint grid background, base styles
-components/
-  Nav.tsx
-  Hero.tsx              headline + animated terminal demo
-  TerminalDemo.tsx       client component, typed CLI walkthrough
-  CopyCommand.tsx         copy-to-clipboard install command
-  TitleBlock.tsx          signature "blueprint title block" element
-  WhySection.tsx           before/after boilerplate comparison
-  HowItWorks.tsx            init → generate → dev sequence
-  OrmSupport.tsx             Mongoose / Prisma / Sequelize cards
-  FileTree.tsx                generated project structure
-  Faq.tsx
-  Footer.tsx
+app/          layout and metadata, homepage, sitemap, robots, social image
+components/   page sections and shared UI
+lib/          site config and route list
+public/       static files
 ```
 
-## Design notes
+Site name, description, and links are in `lib/site.ts`.
 
-The visual concept is architectural blueprint drafting — since unc.js *scaffolds* backends, the page leans on that literally: a navy grid-paper background, stenciled monospace headlines (JetBrains Mono), a real drafting title block repurposed to show package metadata (`DWG`, `REV`, `SCALE`, `DRAWN BY`, `LIC`), and section "as-is / proposed" panels styled like drawing revisions. The one numbered sequence on the page (`init → generate → dev`) is a real, literal workflow, not decorative numbering.
+## Contributing
+
+Issues and pull requests for the website are welcome here. For bugs or feature requests in the CLI, use the [unc.js repository](https://github.com/3mo-tony/uncjs/issues).

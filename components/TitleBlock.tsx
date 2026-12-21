@@ -2,10 +2,10 @@ type Field = { label: string; value: string };
 
 const fields: Field[] = [
   { label: "DWG", value: "unc.js" },
-  { label: "REV", value: "1.0.3" },
+  { label: "REV", value: "1.0.4" },
   { label: "SCALE", value: "npx" },
   { label: "DRAWN BY", value: "3mo-tony" },
-  { label: "LIC", value: "ISC" },
+  { label: "LIC", value: "MIT" },
 ];
 
 export default function TitleBlock({ className = "" }: { className?: string }) {
