@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" fill="none">
-  <rect width="40" height="40" fill="#0F2942" stroke="#1E4266" stroke-width="1"/>
-  <path stroke="#1E4266" stroke-width="0.5" d="M0 10h40M0 20h40M0 30h40M10 0v40M20 0v40M30 0v40"/>
-  <path stroke="#FF6B4A" stroke-width="2" stroke-linecap="square" d="M10 12v16M10 12h6a3 3 0 0 1 0 6h-6M30 12v16M30 28h-6a3 3 0 0 1 0-6h6"/>
-  <path stroke="#4A6B8A" stroke-width="1" d="M2 2h5M2 2v5"/>
-  <text x="50" y="27" fill="#EAF2FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="-0.02em">unc.js</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-28.5 -28.5 120 120" width="512" height="512" fill="none">
+  <title>unc.js</title>
+  <rect x="-28.5" y="-28.5" width="120" height="120" fill="#0A1E30"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#EAF2FA" stroke-width="6" d="M4 22v11a8 8 0 0 0 16 0v-3a8 8 0 0 1 16 0v11"/>
+    <path stroke="#FF6B4A" stroke-width="6" d="M59 25a9.5 9.5 0 1 0 0 13"/>
+    <path stroke="#FF6B4A" stroke-width="6" d="M-5 11.5c-5 0-6 2-6 6v7c0 4-1 6-5 7c4 1 5 3 5 7v7c0 4 1 6 6 6M68 11.5c5 0 6 2 6 6v7c0 4 1 6 5 7c-4 1-5 3-5 7v7c0 4-1 6-6 6"/>
+  </g>
 </svg>

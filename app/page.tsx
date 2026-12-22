@@ -1,4 +1,5 @@
 import Nav from "@/components/Nav";
+import { LogoMark } from "@/components/Logo";
 import Hero from "@/components/Hero";
 import WhySection from "@/components/WhySection";
 import HowItWorks from "@/components/HowItWorks";
@@ -12,6 +13,9 @@ export default function Home() {
   return (
     <>
       <HomePageJsonLd />
+      <div className="intro" aria-hidden="true">
+        <LogoMark className="w-64 sm:w-80" />
+      </div>
       <main className="min-h-screen overflow-x-hidden bg-bg">
         <Nav />
         <Hero />

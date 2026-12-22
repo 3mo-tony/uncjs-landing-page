@@ -56,7 +56,64 @@ body {
   letter-spacing: 0.04em;
 }
 
+/* Opening screen: {} opens, a line draws "unc" and retracts, {} closes.
+   CSS only, so it plays before JavaScript loads and always clears itself. */
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  background: #0a1e30;
+  pointer-events: none;
+  animation: intro-leave 0.35s ease-out 2.8s both;
+}
+.intro path {
+  animation-duration: 2.8s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: both;
+}
+.intro .logo-open {
+  --shut: 31px;
+  animation-name: intro-brace;
+}
+.intro .logo-close {
+  --shut: -31px;
+  animation-name: intro-brace;
+}
+/* The gap and the 1.01 offset keep round line caps from showing as dots. */
+.intro .logo-un,
+.intro .logo-c {
+  stroke-dasharray: 1 2;
+}
+.intro .logo-un {
+  animation-name: intro-un;
+}
+.intro .logo-c {
+  animation-name: intro-c;
+}
+@keyframes intro-brace {
+  0%, 10%, 92%, 100% { transform: translateX(var(--shut)); }
+  24%, 80% { transform: none; }
+}
+@keyframes intro-un {
+  0%, 20% { stroke-dashoffset: 1.01; }
+  40%, 70% { stroke-dashoffset: 0; }
+  82%, 100% { stroke-dashoffset: 1.01; }
+}
+@keyframes intro-c {
+  0%, 38% { stroke-dashoffset: 1.01; }
+  50%, 62% { stroke-dashoffset: 0; }
+  71%, 100% { stroke-dashoffset: 1.01; }
+}
+@keyframes intro-leave {
+  to { opacity: 0; visibility: hidden; }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .intro {
+    display: none;
+  }
   * {
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;

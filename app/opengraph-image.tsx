@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { LogoMark } from "@/components/Logo";
 import { siteConfig } from "@/lib/site";
 
 export const runtime = "edge";
@@ -25,24 +26,9 @@ export default function OpenGraphImage() {
           fontFamily: "ui-monospace, monospace",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
-          <div
-            style={{
-              width: "56px",
-              height: "56px",
-              border: "2px solid #1E4266",
-              backgroundColor: "#0F2942",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              color: "#FF6B4A",
-              fontSize: "28px",
-              fontWeight: 700,
-            }}
-          >
-            {"{u}"}
-          </div>
-          <span style={{ fontSize: "36px", fontWeight: 700 }}>unc.js</span>
+        <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+          <LogoMark width={154} height={72} />
+          <span style={{ fontSize: "36px", fontWeight: 700 }}>.js</span>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>

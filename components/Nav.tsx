@@ -19,7 +19,7 @@ export default function Nav() {
   return (
     <header className="relative z-20 border-b border-grid/80">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 sm:py-5">
-        <a href="#top" className="flex items-baseline gap-2 font-mono text-ink">
+        <a href="#top" className="flex items-center gap-2 font-mono text-ink">
           <Logo />
           <span className="hidden text-[11px] text-ink-faint sm:inline">
             /ʌŋk/

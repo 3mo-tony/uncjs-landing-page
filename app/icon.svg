@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" fill="#0A1E30"/>
-  <path stroke="#1E4266" stroke-width="0.5" d="M0 8h32M0 16h32M0 24h32M8 0v32M16 0v32M24 0v32"/>
-  <path stroke="#FF6B4A" stroke-width="1.5" stroke-linecap="square" d="M9 10v12M9 10h5a3 3 0 0 1 0 6H9M23 10v12M23 22h-5a3 3 0 0 1 0-6h5"/>
-  <path stroke="#4A6B8A" stroke-width="1" d="M2 2h6M2 2v6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>unc.js</title>
+  <rect x="0" y="0" width="64" height="64" fill="#0A1E30"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#FF6B4A" stroke-width="6.5" d="M17 9h-1a6 6 0 0 0-6 6v10c0 4-2 7-6 7c4 0 6 3 6 7v10a6 6 0 0 0 6 6h1M47 9h1a6 6 0 0 1 6 6v10c0 4 2 7 6 7c-4 0-6 3-6 7v10a6 6 0 0 1-6 6h-1"/>
+    <path stroke="#EAF2FA" stroke-width="7.5" d="M23.5 21v13a8.5 8.5 0 0 0 17 0V21"/>
+  </g>
 </svg>
