@@ -38,6 +38,9 @@ export const metadata: Metadata = {
     "uncjs",
     "node cli scaffold",
     "express backend generator",
+    "fastify project generator",
+    "nestjs scaffold cli",
+    "node jwt auth boilerplate",
     "crud generator node",
     "mongoose scaffold cli",
     "prisma scaffold cli",
@@ -78,7 +81,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteConfig.fullTitle,
     description:
-      "Scaffold Express apps, wire your ORM, and generate full CRUD modules in one command.",
+      "Scaffold Express, Fastify, or NestJS APIs with auth, and generate full CRUD modules in one command.",
   },
   alternates: {
     canonical: siteUrl,

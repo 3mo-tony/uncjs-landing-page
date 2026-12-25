@@ -39,6 +39,9 @@ export default function Footer() {
             >
               github ↗
             </a>
+            <a href="/docs" className="transition-colors hover:text-accent">
+              docs
+            </a>
             <a
               href="https://github.com/3mo-tony/uncjs/blob/main/COMMANDS.md"
               target="_blank"

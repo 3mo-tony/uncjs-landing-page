@@ -4,14 +4,17 @@ const before = [
   "Re-wire the ORM loader and connection handling",
   "Build a base service class from memory, again",
   "Write model → service → controller → routes ×N",
-  "Set up ESLint, Prettier, Husky separately",
+  "Rebuild login, API docs, and tests",
 ];
 
 const after = [
-  { cmd: "unc init my-api", result: "Full scaffold + BaseService + ORM setup" },
+  {
+    cmd: "unc init my-api --auth jwt",
+    result: "Full scaffold, ORM setup, login, and Docker files",
+  },
   {
     cmd: "unc generate module events",
-    result: "Model, service, controller, routes, schemas, DTOs",
+    result: "Model, migration, controller, routes, API docs, tests",
   },
 ];
 

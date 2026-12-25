@@ -2,7 +2,7 @@ type Field = { label: string; value: string };
 
 const fields: Field[] = [
   { label: "DWG", value: "unc.js" },
-  { label: "REV", value: "1.0.4" },
+  { label: "REV", value: "1.1.0" },
   { label: "SCALE", value: "npx" },
   { label: "DRAWN BY", value: "3mo-tony" },
   { label: "LIC", value: "MIT" },

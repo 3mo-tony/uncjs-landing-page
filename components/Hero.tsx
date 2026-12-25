@@ -18,10 +18,10 @@ export default function Hero() {
             </span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-ink-dim sm:text-lg">
-            unc.js scaffolds Express apps in JS or TS, wires up Mongoose,
-            Prisma, or Sequelize, and generates full CRUD modules — model,
-            service, controller, routes, schemas, DTOs — in one command.
-            Layered architecture, your stack, no folder plumbing.
+            unc.js scaffolds Express, Fastify, or NestJS APIs in TS or JS,
+            wires up Mongoose, Prisma, or Sequelize, and adds login with JWT,
+            sessions, or Passport. Then it generates full CRUD modules in one
+            command.
           </p>
 
           <div className="mt-8 max-w-md space-y-3">

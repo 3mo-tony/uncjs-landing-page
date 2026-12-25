@@ -1,24 +1,24 @@
 const orms = [
   {
     name: "Sequelize",
-    tag: "PostgreSQL · default",
+    tag: "PostgreSQL, MySQL, SQLite",
     flag: "--orm sequelize",
     detail:
-      "DataTypes-based models, ModelStatic base service, transactions, include for population. Tables registered in src/constants/tables.ts.",
+      "Models, relations, and a migration for every module. npm run db:migrate applies them, and db:undo reverts the last one.",
   },
   {
     name: "Mongoose",
-    tag: "MongoDB",
+    tag: "MongoDB · default",
     flag: "--orm mongoose",
     detail:
-      "Schema + model generation, FilterQuery-based base service, controllers keyed on _id instead of numeric id.",
+      "Schemas with soft delete, population of related records, and references that are checked when you save.",
   },
   {
     name: "Prisma",
-    tag: "SQL, type-safe client",
+    tag: "PostgreSQL, MySQL, SQLite",
     flag: "--orm prisma",
     detail:
-      "Wired into the same init → generate flow, stored in .uncjs.json so every later generate command targets the right templates.",
+      "Prisma 7 with a type-safe client. Each module is added to schema.prisma, its migration is written, and the client is refreshed.",
   },
 ];
 
@@ -33,8 +33,8 @@ export default function OrmSupport() {
           Pick your ORM. unc.js adapts.
         </h2>
         <p className="mt-4 max-w-2xl text-ink-dim">
-          The choice is made once, at <code className="text-ink">init</code>,
-          and recorded in <code className="text-ink">.uncjs.json</code>. Every
+          You choose once, at <code className="text-ink">init</code>, and it is
+          recorded in <code className="text-ink">.uncjs.json</code>. Every
           later <code className="text-ink">generate</code> command reads it
           and picks the matching templates automatically.
         </p>

@@ -1,7 +1,7 @@
 const faqs = [
   {
     q: "What is unc.js?",
-    a: "unc.js (also written uncjs) is an open-source command-line tool for Node.js. It scaffolds Express backends in JavaScript or TypeScript and generates CRUD modules for Mongoose, Prisma, or Sequelize.",
+    a: "unc.js (also written uncjs) is an open-source command-line tool for Node.js. It scaffolds Express, Fastify, and NestJS APIs in TypeScript or JavaScript, and generates CRUD modules for Mongoose, Prisma, or Sequelize.",
   },
   {
     q: "How do I install unc.js from npm?",
@@ -9,7 +9,23 @@ const faqs = [
   },
   {
     q: "How is unc.js different from the NestJS CLI?",
-    a: "The workflow is similar: init a project, then generate modules. The output is not: unc.js generates a plain, layered Express app rather than a NestJS one.",
+    a: "The NestJS CLI creates NestJS files for you to fill in. unc.js generates working CRUD modules with a database, validation, tests, and optional auth, and does it for Express and Fastify too.",
+  },
+  {
+    q: "Does unc.js include authentication?",
+    a: "Yes. Choose JWT, sessions, or Passport at init. Users log in with email, phone, or username, by password or one-time code, or with Google or Apple. Two-factor login works with codes, authenticator apps, and biometrics. Password reset, roles, and rate limiting are included.",
+  },
+  {
+    q: "Can I add login or two-factor login after creating the project?",
+    a: "Yes. Run unc add in the project and pick what is missing: login, Google and Apple, two-factor login, languages, Docker, ESLint, Prettier, or Husky. It merges into your code and writes the database migration. Only the framework, language, ORM, and database are fixed at the start.",
+  },
+  {
+    q: "Can AI coding agents use unc.js?",
+    a: "Yes. Pass --yes and it never asks a question. Every project includes an AGENTS.md that explains the structure and how to add modules.",
+  },
+  {
+    q: "Which databases does unc.js support?",
+    a: "MongoDB with Mongoose, and PostgreSQL, MySQL, or SQLite with Prisma or Sequelize.",
   },
 ];
 

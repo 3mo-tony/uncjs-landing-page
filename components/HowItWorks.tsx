@@ -2,20 +2,26 @@ const steps = [
   {
     n: "01",
     title: "init",
-    cmd: "unc init events-api --language ts --orm mongoose",
-    body: "Prompts for language, ORM, and tooling — or take the flags non-interactively. Runs npm install and leaves you with a full project: BaseService, ORM setup, path aliases, ESLint, Prettier.",
+    cmd: "unc init events-api --framework fastify --orm prisma --auth jwt",
+    body: "Answer a few prompts, or pass --yes and flags to skip them. Runs npm install and leaves you with a full project: BaseService, ORM setup, auth, error handling, Docker, ESLint, Prettier.",
   },
   {
     n: "02",
     title: "generate module",
-    cmd: "unc generate module events --fields name:string,startsAt:date",
-    body: "One command produces the full vertical slice — model, service, controller, routes, contracts, Zod schemas, DTOs — and patches every barrel file and route index that needs to know about it.",
+    cmd: 'unc generate module events --fields "name:string,startsAt:date,hostId:ref:users" --protected',
+    body: "One command produces the full vertical slice: model, migration, service, controller, routes, validation, API docs, and tests. It mounts the routes for you, and --protected makes them require a login.",
   },
   {
     n: "03",
+    title: "add what you left out",
+    cmd: "unc add --social google,apple --2fa totp,passkey",
+    body: "Need login, Google, two-factor, Docker, or another language later? This merges it into your code and writes the migration. Your changes and your users stay.",
+  },
+  {
+    n: "04",
     title: "develop",
-    cmd: "npm run dev",
-    body: "Hot reload via nodemon + tsx. Customize the generated service, add associations or auth middleware, and ship — the base CRUD behavior stays intact underneath.",
+    cmd: "npm run db:migrate && npm run dev",
+    body: "Creates the tables and starts with hot reload, with API docs at /docs. Customize the generated service, add your business rules, and ship. The base CRUD behavior stays intact underneath.",
   },
 ];
 
@@ -30,7 +36,7 @@ export default function HowItWorks() {
           How it works
         </h2>
 
-        <div className="mt-8 grid gap-px overflow-hidden border border-ink-faint/60 bg-ink-faint/60 sm:mt-10 md:grid-cols-3">
+        <div className="mt-8 grid gap-px overflow-hidden border border-ink-faint/60 bg-ink-faint/60 sm:mt-10 md:grid-cols-2">
           {steps.map((step) => (
             <div key={step.n} className="bg-bg p-4 sm:p-6">
               <div className="flex items-baseline gap-3">

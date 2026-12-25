@@ -5,12 +5,11 @@ import Logo from "./Logo";
 
 const links = [
   { href: "#how-it-works", label: "how-it-works" },
+  { href: "#features", label: "features" },
   { href: "#orm-support", label: "orm-support" },
-  {
-    href: "https://github.com/3mo-tony/uncjs/blob/main/COMMANDS.md",
-    label: "docs",
-    external: true,
-  },
+  { href: "#ai", label: "ai-agents" },
+  { href: "#faq", label: "faq" },
+  { href: "/docs", label: "docs" },
 ];
 
 export default function Nav() {
@@ -32,8 +31,6 @@ export default function Nav() {
               <a
                 key={link.href}
                 href={link.href}
-                target={link.external ? "_blank" : undefined}
-                rel={link.external ? "noreferrer" : undefined}
                 className="transition-colors hover:text-ink"
               >
                 {link.label}
@@ -77,13 +74,10 @@ export default function Nav() {
               <a
                 key={link.href}
                 href={link.href}
-                target={link.external ? "_blank" : undefined}
-                rel={link.external ? "noreferrer" : undefined}
                 onClick={() => setOpen(false)}
                 className="border border-ink-faint/40 px-3 py-2 transition-colors hover:border-accent hover:text-accent"
               >
                 {link.label}
-                {link.external ? " ↗" : ""}
               </a>
             ))}
           </div>

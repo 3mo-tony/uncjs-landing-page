@@ -1,7 +1,7 @@
 const DEFAULT_DESCRIPTION =
-  "unc.js is a CLI that scaffolds Express backends (JS or TS) wired to Mongoose, Prisma, or Sequelize, and generates full CRUD modules in one command. Like Nest's nest, but light.";
+  "unc.js is a CLI that scaffolds Express, Fastify, and NestJS APIs in TypeScript or JavaScript with Mongoose, Prisma, or Sequelize. It adds login, and generates CRUD modules with migrations, API docs, and tests.";
 
-const DEFAULT_TITLE = "Express backend & CRUD generator CLI for Node.js";
+const DEFAULT_TITLE = "Express, Fastify & NestJS API generator CLI";
 
 /** Production site URL. NEXT_PUBLIC_SITE_URL overrides; otherwise Vercel's stable production domain (VERCEL_URL is per-deployment and login-protected). */
 export function getSiteUrl(): string {

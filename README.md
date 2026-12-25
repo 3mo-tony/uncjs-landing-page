@@ -1,6 +1,6 @@
 # unc.js landing page
 
-Source for [uncjs.vercel.app](https://uncjs.vercel.app), the website of **unc.js**: a CLI that scaffolds Express backends (JavaScript or TypeScript) with Mongoose, Prisma, or Sequelize, and generates full CRUD modules in one command.
+Source for [uncjs.vercel.app](https://uncjs.vercel.app), the website of **unc.js**: a CLI that scaffolds Express, Fastify, and NestJS APIs with Mongoose, Prisma, or Sequelize, adds auth, and generates full CRUD modules in one command.
 
 > Looking for the CLI itself? See [`@3mo.tony/unc.js` on npm](https://www.npmjs.com/package/@3mo.tony/unc.js), the [source code](https://github.com/3mo-tony/uncjs), or the [command reference](https://github.com/3mo-tony/uncjs/blob/main/COMMANDS.md).
 

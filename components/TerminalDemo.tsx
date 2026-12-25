@@ -9,22 +9,27 @@ type Line = {
 
 const SCRIPT: Line[] = [
   { type: "cmd", text: "npx @3mo.tony/unc.js init events-api" },
+  { type: "out", text: "? Framework ………… Express" },
   { type: "out", text: "? Language …………… TypeScript" },
   { type: "out", text: "? ORM ……………………… Mongoose" },
-  { type: "out", text: "? Tooling ………………… ESLint, Prettier, Husky" },
+  { type: "out", text: "? Auth …………………… JWT" },
+  { type: "out", text: "? Languages ………… English, Arabic" },
   { type: "dim", text: "  scaffolding src/, config, BaseService … done" },
   { type: "cmd", text: "cd events-api" },
   {
     type: "cmd",
-    text: "unc generate module events --fields name:string,startsAt:date",
+    text: 'unc generate module events --fields "name:string,startsAt:date"',
   },
   { type: "dim", text: "  + src/models/events.model.ts" },
   { type: "dim", text: "  + src/services/events.service.ts" },
   { type: "dim", text: "  + src/controllers/events.controller.ts" },
   { type: "dim", text: "  + src/routes/events.routes.ts" },
+  { type: "dim", text: "  + src/swagger/paths/events.paths.ts" },
+  { type: "dim", text: "  + tests/events.test.ts" },
   { type: "dim", text: "  ~ src/routes/index.ts  (mounted)" },
   { type: "cmd", text: "npm run dev" },
   { type: "out", text: "  API ready → /api/v1/events" },
+  { type: "out", text: "  API docs  → /docs" },
 ];
 
 const TYPE_SPEED = 26;

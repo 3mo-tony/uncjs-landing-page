@@ -52,13 +52,13 @@ export default function OpenGraphImage() {
               lineHeight: 1.4,
             }}
           >
-            Scaffold Express apps, wire your ORM, generate full CRUD modules in
-            one command.
+            Scaffold Express, Fastify, or NestJS APIs with auth, and generate
+            full CRUD modules in one command.
           </div>
         </div>
 
         <div style={{ fontSize: "20px", color: "#4A6B8A" }}>
-          CLI for Node backends · Express · Mongoose · Prisma · Sequelize
+          Mongoose · Prisma · Sequelize · JWT · Sessions · Passport
         </div>
       </div>
     ),

@@ -1,3 +1,5 @@
+import { guides } from "./guides";
+
 export type SiteRoute = {
   path: string;
   lastModified?: Date | string;
@@ -21,6 +23,11 @@ export function getStaticRoutes(): SiteRoute[] {
       priority: 1,
       lastModified: new Date(),
     },
+    { path: "/docs", priority: 0.9 },
+    ...guides.map(({ slug }) => ({
+      path: `/guides/${slug}`,
+      priority: 0.8,
+    })),
   ];
 }
 

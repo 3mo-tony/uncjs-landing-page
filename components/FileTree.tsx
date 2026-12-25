@@ -1,18 +1,22 @@
 const tree = [
   { path: "src/adapters/", note: "external service adapters" },
+  { path: "src/auth/", note: "login, guards, tokens" },
   { path: "src/combined-services/", note: "cross-model orchestration" },
   { path: "src/config/", note: "environment + app config" },
   { path: "src/constants/", note: "endpoints, tables, messages" },
   { path: "src/contracts/", note: "interfaces + DTO contracts" },
   { path: "src/controllers/", note: "request handlers" },
-  { path: "src/loaders/", note: "express + database bootstrap" },
-  { path: "src/middlewares/", note: "express middlewares" },
+  { path: "src/loaders/", note: "server + database startup" },
+  { path: "src/locales/", note: "error messages by language" },
+  { path: "src/middlewares/", note: "validation + error handling" },
+  { path: "src/migrations/", note: "table changes (sequelize)" },
   { path: "src/models/", note: "database models" },
   { path: "src/routes/", note: "api route definitions" },
   { path: "src/schemas/", note: "zod validation schemas" },
   { path: "src/services/", note: "business logic layer" },
-  { path: "src/swagger/", note: "openapi definitions" },
+  { path: "src/swagger/", note: "api docs" },
   { path: "src/types/", note: "enums + dto types" },
+  { path: "tests/", note: "http tests + factories" },
 ];
 
 export default function FileTree() {
@@ -38,7 +42,7 @@ export default function FileTree() {
               <code className="text-ink">@services</code>,{" "}
               <code className="text-ink">@controllers</code>,{" "}
               <code className="text-ink">@schema</code>…) out of the box,
-              plus an ESLint v9 flat config and Prettier.
+              plus an ESLint flat config and Prettier.
             </p>
           </div>
 
