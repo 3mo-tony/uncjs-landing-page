@@ -1,7 +1,12 @@
+import CopyButton from "./CopyButton";
+
 export default function Code({ children }: { children: string }) {
   return (
-    <pre className="mt-4 whitespace-pre-wrap break-words border border-ink-faint/50 bg-panel px-4 py-3 font-mono text-[12px] leading-relaxed text-ink sm:text-[13px]">
-      <code>{children}</code>
-    </pre>
+    <div className="mt-4 flex border border-ink-faint/50 bg-panel">
+      <pre className="min-w-0 flex-1 whitespace-pre-wrap break-words py-3 pl-4 font-mono text-[12px] leading-relaxed text-ink sm:text-[13px]">
+        <code>{children}</code>
+      </pre>
+      <CopyButton text={children} />
+    </div>
   );
 }
